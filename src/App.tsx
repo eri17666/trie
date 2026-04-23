@@ -146,8 +146,8 @@ export default function App() {
     <main className="app-shell">
       <section className="workspace-hero">
         <div className="hero-copy">
-          <span className="eyebrow">Visualizador de estructura de datos</span>
-          <h1>Trie Visual PRO</h1>
+          <span className="eyebrow">Estructuras</span>
+          <h1>Trie</h1>
           <p>
             Inserta una palabra y observa como cada caracter activa el vector,
             crea nodos y construye el grafo.
